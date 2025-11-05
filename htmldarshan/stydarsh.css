@@ -1,0 +1,166 @@
+.*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@import url(<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">);
+body{
+    font-family:  font-family: "Inter", sans-serif;
+}
+.text-center{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+
+}
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.nav-link{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    font-size: 20px;
+    
+}
+.hero{
+    height: 800px;
+    background-image: url('/2.jpg');
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+.herot{
+    font-size: 100px;
+    margin-top: 5px;
+    padding-top: 160px;
+}
+.heros{
+    font-size: 40px;
+    
+}
+.herob{
+    font-size: 20px;
+    margin-top: 60px;
+    background-color: blanchedalmond;
+    border-radius: 25px;
+    padding: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    color:black ;
+
+}
+.herob:hover{
+    background-color: blue;
+    color: #ffffff;
+}
+.about-us{
+    text-align: center;
+    margin: 180px;
+    background-color: rgb(217, 210, 201);
+    padding: 60px;
+    border-radius: 50px;
+    
+
+}
+.abtt{
+    font-size: 50px;
+
+}
+.layout{
+    font-size: 20px;
+}
+.destion-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 30px;
+    gap: 40px;
+    text-align: center;
+    place-items: center;
+    
+}
+ .popu{
+        background-color: rgb(204, 190, 217);
+    }
+
+.dest-item img{
+    width: 75%;
+    border: yellow solid 5px;
+   
+}
+.dest-item:hover img{transform: scale(1.1);}
+.pop-destinations{
+    font-size: 50px;
+    text-align: center;
+    padding: 30px;
+    
+}
+.tre{
+    font-size: 25px;
+    text-align: center;
+    margin-top: 10px;
+    
+}.cantact{
+    margin-top: 70px;
+    background-color: rgb(191, 224, 224);
+    padding: 20px;
+
+}
+.cantact-card{
+    background-color: rgba(240, 240, 247, 0.862);
+    border-radius: 20px;
+    padding: 30px;
+    width: 650px;
+    margin: auto;
+     max-width: 100%;
+}
+.label{
+    display: block;
+    font-size: 15px;
+    margin: 10px;
+}
+input{
+    width: 90%;
+    font-size: 20px;
+    padding: 10px;
+    margin: 10px;
+}
+.cardt{
+    font-size: 40px;
+    text-align: center;
+}
+.btnp{
+    background-color: rgb(213, 103, 103);
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 10px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 15px;
+}
+.btnp:hover{
+    background-color: blue;
+    color: #ffffff;
+}
+.footer{
+    background-color: rgb(35, 32, 32);
+    padding: 40px;
+    color: aliceblue;
+    text-align: center;
+    font-size: 20px;
+    margin: 30px;
+}
+.destion-grid{
+    grid-template-columns: repeat(3, 1fr);
+
+}
